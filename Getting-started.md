@@ -1,6 +1,4 @@
-# Getting started
-
-## Create module
+# Create module
 
 1. Create a new folder in the modules folder
 2. Create a `index.rb` file and paste this template:
